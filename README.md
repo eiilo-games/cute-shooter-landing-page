@@ -198,8 +198,9 @@ After it is live:
   safety form in line with the policy.
 - In App Store Connect, set the privacy policy URL to the same
   `https://cute-shooter.com/privacy/` and keep the App Privacy answers in
-  line with the policy's iPhone and iPad parts (ads without tracking, no
-  analytics, Game Center).
+  line with the policy's iPhone and iPad parts (ads without tracking, usage
+  statistics by Google Analytics for Firebase without the IDFA, Game
+  Center).
 - Give `https://cute-shooter.com/terms/` as the terms and conditions URL (see
   "Terms and conditions").
 - The Google Play buttons point at
